@@ -1,0 +1,353 @@
+* {
+    box-sizing: border-box;
+  }
+  html, body {
+    height: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: "Trebuchet MS", Trebuchet, Arial, sans-serif;
+    background: linear-gradient(180deg, #f6f8fb 0%, #eef4ff 100%);
+    color: #14324f;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+    .nav-blue {
+    background: linear-gradient(#6d94ca, #4a6ea9);
+    padding: 8px 18px;
+    border-bottom: 4px solid rgba(255, 102, 204, 0.06);
+    display: flex;
+    align-items: center;
+  }
+  .nav-blue .logo-orkut {
+    font-weight: 700;
+    color: #ff66cc;
+    background: #fff;
+    border-radius: 0;
+    padding: 6px 10px;
+    font-size: 20px;
+    box-shadow: none;
+    margin-right: 20px;
+    user-select: none;
+  }
+  .nav-blue nav {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-grow: 1;
+  }
+  .nav-blue nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 4px 6px;
+    border-radius: 0;
+  }
+  .nav-blue nav a:hover {
+    background: rgba(255,255,255,0.2);
+  }
+  .nav-blue nav a.sair {
+    margin-left: auto;
+    opacity: 0.95;
+  }
+  
+  .top-right input {
+    border: 1px solid #ccc;
+    padding: 3px;
+    border-radius: 0;
+  }
+    .layout {
+    display: grid;
+    grid-template-columns: 240px 1fr 280px;
+    gap: 18px;
+    max-width: 1200px;
+    margin: 18px auto;
+    padding: 0 12px;
+    align-items: start;
+  }
+    .col-left {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .profile-card {
+    background: #fff;
+    border: 1px solid #dfe7f4;
+    border-radius: 0;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 6px 14px rgba(10, 20, 40, 0.03);
+    position: relative;
+  }
+  .avatar {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 8px;
+    background-image: url("https://randomuser.me/api/portraits/women/68.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 0;
+    border: 1px solid #ccc;
+  }
+  .profile-card .edit {
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    font-size: 12px;
+    color: #4a6ea9;
+    cursor: pointer;
+  }
+  .profile-card .location {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+  }
+    .left-links {
+    background: #fff;
+    border: 1px solid #dfe7f4;
+    padding: 10px;
+    border-radius: 0;
+    list-style: none;
+    margin: 0;
+  }
+  
+  .left-links li {
+    padding: 8px 0;
+    color: #2f4b72;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s ease;
+  }
+  
+  .left-links li:last-child {
+    border-bottom: none;
+  }
+  
+  .left-links li strong {
+    color: #1155cc;
+    font-weight: bold;
+  }
+  
+  .left-links li:hover {
+    background-color: #f5f9ff;
+  }
+    .col-center {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .scrapbook {
+    background: #fff;
+    border-radius: 0;
+    padding: 12px;
+    border: 1px solid #dfe7f4;
+    box-shadow: 0 8px 22px rgba(10, 20, 40, 0.04);
+  }
+  .scrapbook h2 {
+    margin: 4px 0 8px;
+    color: #15395f;
+    font-size: 18px;
+  }
+  .scrapbook h2 .count {
+    color: #666;
+    font-weight: normal;
+  }
+  
+  .location {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+    .new-recado-box {
+    margin-bottom: 15px;
+  }
+  .new-recado-box textarea {
+    width: 100%;
+    height: 80px;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #dfe7f4;
+    border-radius: 0;
+    resize: vertical;
+    font-family: "Trebuchet MS", Trebuchet, Arial, sans-serif;
+    color: #14324f;
+  }
+  .btn-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 6px;
+  }
+  .btn-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-group button {
+    background-color: #1155cc;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 13px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+  }
+  .btn-group button:hover {
+    background-color: #0b3a92;
+  }
+  .tips {
+    color: #1155cc;
+    font-style: italic;
+    font-weight: 700;
+    text-decoration: underline;
+    user-select: none;
+    font-size: 14px;
+    margin-left: 8px;
+  }
+    .recado-actions {
+    background: #f5f5f5;
+    padding: 10px;
+    border-radius: 0;
+    margin-bottom: 15px;
+  }
+  .recado-actions h3 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    color: #333;
+  }
+  .select-options {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+  .select-options a {
+    color: #1155cc;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .pagination {
+    font-size: 13px;
+    color: #666;
+  }
+  .pagination a {
+    color: #1155cc;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .pagination.bottom {
+    text-align: center;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+  }
+    .recados-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .recado {
+    background: #fff;
+    border: 1px solid #dfe7f4;
+    padding: 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  .recado-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .recado-header .autor {
+    font-weight: bold;
+    color: #1155cc;
+  }
+  
+  .recado-header .data {
+    color: #666;
+    font-size: 12px;
+  }
+  
+  .recado-mensagem {
+    color: #333;
+    line-height: 1.4;
+  }
+  
+  .btn-ordenar {
+    background-color: #ff66cc;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 13px;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-ordenar:hover {
+    background-color: #e055b5;
+  }
+  
+  .col-right .box {
+    background: #fff;
+    border-radius: 0;
+    border: 1px solid #dfe7f4;
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+  .col-right h4 {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #1155cc;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .friends-grid, .com-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .friend, .com {
+    width: 100%;
+    height: 80px;
+    overflow: hidden;
+    border: 1px solid #ccc;
+    border-radius: 0;
+  }
+  .friend img, .com img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+  }
+  
+  .footer {
+    background: #15395f;
+    color: #eee;
+    font-size: 13px;
+    padding: 10px 12px;
+    text-align: center;
+    border-top: 4px solid rgba(255, 102, 204, 0.06);
+  }
+  .footer-links {
+    margin-bottom: 8px;
+  }
+  .footer-links a {
+    color: #aaa;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: 400;
+  }
+  .footer-links a:hover {
+    color: #ff66cc;
+  }

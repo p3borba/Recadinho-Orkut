@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mural de Recados — Orkut Retro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav-blue">
+    <span class="logo-orkut">orkut</span>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Perfil</a>
+      <a href="#">Página de Recados</a>
+      <a href="#">Amigos</a>
+      <a href="#">Comunidades</a>
+      <a href="#" class="sair">Sair</a>
+    </nav>
+    <div class="top-right">
+      <input aria-label="pesquisa" placeholder="pesquisa" />
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="col-left">
+      <div class="profile-card">
+        <div class="avatar" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrYq2aefvcQKvzgqOKIvWAtxdrADSn7CbzXlwr1Q_jHsY3flDZK1UTbeDIh_HsTLDXl_s&usqp=CAU')"></div>
+        <a class="edit">editar</a>
+        <div class="location">São Paulo, Brasil</div>
+      </div>
+
+      <ul class="left-links">
+        <li>👤 <strong>perfil</strong></li>
+        <li>📝 <strong>recados</strong></li>
+        <li>📷 <strong>fotos</strong></li>
+        <li>🎥 <strong>védeos</strong></li>
+        <li>📊 <strong>fatos</strong></li>
+        <li>✉️ <strong>mensagens</strong></li>
+        <li>📄 <strong>depoimentos</strong></li>
+        <li>⚙️ <strong>configurações</strong></li>
+        <li>👥 <strong>ver amigos</strong></li>
+      </ul>
+    </aside>
+
+    <section class="col-center">
+      <div class="new-recado-box">
+        <textarea placeholder="Escreva seu recado aqui..."></textarea>
+        <div class="btn-row">
+          <div class="btn-group">
+            <button>enviar recado</button>
+            <button>visualizar</button>
+            <button>adicionar foto</button>
+            <span class="tips">dicas de recados</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scrapbook">
+        <h2>Minha página de recados <span class="count" id="contador-recados">(0)</span></h2>
+        <div class="location">Inclusivo: cacao(a) São Paulo, Brasil</div>
+
+        <div class="recado-actions">
+          <h3>excluir recados selecionados</h3>
+          <div class="select-options">
+            <span>Selecionar:</span>
+            <a href="#">Todos</a>,
+            <a href="#">Nenhum</a>
+          </div>
+          <button id="ordenar-btn" class="btn-ordenar">Ordenar por Autor</button>
+          <div class="pagination">
+            <span>Ver 10 recados</span>
+            <a href="#">primeira</a> | 
+            <a href="#">anterior</a> | 
+            <a href="#">próxima ></a> | 
+            <a href="#">última</a>
+          </div>
+        </div>
+
+        <ul class="recados-list" id="mural-lista">
+        </ul>
+      </div>
+    </section>
+
+    <aside class="col-right">
+      <div class="box">
+        <h4>meus amigos</h4>
+        <div class="friends-grid">
+          <div class="friend"><img src="https://randomuser.me/api/portraits/men/27.jpg" alt="Amigo 1"></div>
+          <div class="friend"><img src="https://randomuser.me/api/portraits/women/10.jpg" alt="Amiga 2"></div>
+          <div class="friend"><img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Amigo 3"></div>
+          <div class="friend"><img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Amiga 4"></div>
+          <div class="friend"><img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Amigo 5"></div>
+          <div class="friend"><img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Amiga 6"></div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h4>minhas comunidades</h4>
+        <div class="com-grid">
+          <div class="com"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGg2jS45sSMCTL9OcPlhGxstF0OK0fO7gwHLIb-HgmtDEuX7st1a3GLRvH_f0PAmFPxa0nf-kv2WmUL87gEasJSHVMUrCtTujJig6BeFVj9FSRB-OzEiWvHLo1mpvj1vLXfUvnXXGNHsA/s1600/garfield.jpg" alt="Comunidade 1"></div>
+          <div class="com"><img src="https://obarquinhocultural.com/wp-content/uploads/2010/11/e8b9f-michael_jackson_.jpg?w=144" alt="Comunidade 2"></div>
+          <div class="com"><img src="https://pbs.twimg.com/profile_images/728255207633735681/_8p9-WDt_400x400.jpg" alt="Comunidade 3"></div>
+          <div class="com"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRypT9-cT0UB8dI9Jqqk5G9iEU4ljljfeT7reOBt0XG3DwqcaGF" alt="Comunidade 4"></div>
+          <div class="com"><img src="https://babies.constancezahn.com/wp-content/uploads/2016/11/destaque-254.jpg" alt="Comunidade 5"></div>
+          <div class="com"><img src="https://i.pinimg.com/280x280_RS/90/59/24/9059240d0f147e4a6af06b77404e2df4.jpg" alt="Comunidade 6"></div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="#">Ajuda</a>
+      <a href="#">Privacidade</a>
+      <a href="#">Termos</a>
+    </div>
+    © 2004 - 2025 Orkut Retro
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
